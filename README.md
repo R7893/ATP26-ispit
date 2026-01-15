@@ -23,6 +23,9 @@ Another portion of the research is understanding the end-user and the purpose of
 
 It helps to identify and prove or disprove assumptions, find commonalities across target audience members, and recognize their needs, goals, and mental models.
 
+ ![pexels-picjumbo-com-55570-196644](https://github.com/user-attachments/assets/c67af487-a2b2-4619-91ea-b5435fb0a92b)
+
+
 ### Visual design
 Visual design, also commonly known as graphic design, user interface design, communication design, and visual communication, represents the aesthetics or look and feel of the front end of any user interface. Graphic treatment of interface elements is often perceived as the visual design. The purpose of visual design is to use visual elements like colors, images, and symbols to convey a message to its audience. Fundamentals of Gestalt psychology and visual perception give a cognitive perspective on how to create effective visual communication.[7]
 
@@ -45,6 +48,9 @@ Main article: Usability
 Usability is the extent to which a product can be used by specified users to achieve specified goals with effectiveness, efficiency and satisfaction in a specified context of use.[16]
 
 Usability is attached to all tools used by humans and is extended to both digital and non-digital devices. Thus, it is a subset of user experience but not wholly contained. The section of usability that intersects with user experience design is related to humans' ability to use a system or application. Good usability is essential to positive user experience but does not alone guarantee it.[17]
+
+![pexels-fauxels-3184455](https://github.com/user-attachments/assets/dd0d2fa8-10ca-4585-8c7b-6cbc30472f57)
+
 
 ### Accessibility
 Main article: Accessibility
@@ -70,4 +76,9 @@ Once a solid and stable framework is established, wireframes are translated from
 User research is the systematic study of target users and their requirements in order to add realistic contexts and insights to the design process. It commonly involves methods such as interviews, surveys, field studies, and contextual inquiry. The data gathered from user research helps designers understand user goals, behaviors, and pain points, which in turn informs design decisions throughout the product lifecycle.[24] By grounding design choices in evidence rather than assumptions, user research reduces the risk of creating products that fail to meet user needs. It also supports the creation of user personas and scenarios, which help maintain a user-centered focus during design and development.[25]
 
 
-/[https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg]
+## Izvori(Link)
+Slika 1. https://www.pexels.com/photo/people-inside-building-3184455/
+
+Slika 2. https://www.pexels.com/photo/notebook-beside-the-iphone-on-table-196644/
+
+Wiki: https://en.wikipedia.org/wiki/User_experience_design#Elements
